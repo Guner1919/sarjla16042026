@@ -1,0 +1,22 @@
+{
+  "name": "@sarjla/station-providers",
+  "version": "0.1.0",
+  "description": "Türkiye EV şarj istasyonu sağlayıcılarından veri çeken modül",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "fetch": "ts-node scripts/fetch-stations.ts",
+    "fetch:json": "ts-node scripts/fetch-stations.ts --output json",
+    "fetch:sqlite": "ts-node scripts/fetch-stations.ts --output=sqlite"
+  },
+  "dependencies": {
+    "sql.js": "^1.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/sql.js": "^1.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
